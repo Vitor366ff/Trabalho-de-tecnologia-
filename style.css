@@ -1,0 +1,43 @@
+:root{
+  --bg:#0f1115;
+  --card:#16181d;
+  --muted:#9aa4b2;
+  --accent:#7c5cff;
+  --text:#e6eef8;
+  --success:#3ddc84;
+  --danger:#ff6b6b;
+}
+
+*{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+html,body,#main{height:100%;margin:0;padding:0;background:var(--bg);color:var(--text);}
+.app{max-width:920px;margin:24px auto;padding:16px;}
+header{display:flex;align-items:center;gap:16px;}
+header h1{margin:0;font-size:1.6rem;}
+.subtitle{margin:0;color:var(--muted);font-size:0.95rem;}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(0,0,0,0.5);}
+.center{text-align:center;}
+.hidden{display:none;}
+.cover{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px;}
+
+/* grid for professions */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:12px 0;}
+.prof-card{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;transition:transform .12s,box-shadow .12s;}
+.prof-card img{width:100%;height:78px;object-fit:cover;border-radius:6px;}
+.prof-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,0.6);}
+
+/* question & answers */
+.question-area{padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:linear-gradient(180deg, rgba(0,0,0,0.15), transparent);margin-bottom:12px;}
+.answers{display:flex;flex-direction:column;gap:10px;}
+.answer{padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);cursor:pointer;background:transparent;transition:all .12s;text-align:left;}
+.answer:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,0.35);}
+.answer.selected{outline:3px solid rgba(124,92,255,0.2);}
+.answer.correct{background:rgba(61,220,132,0.12);border-color:rgba(61,220,132,0.25);}
+.answer.wrong{background:rgba(255,107,107,0.08);border-color:rgba(255,107,107,0.18);opacity:0.95;}
+
+/* buttons */
+.btn{padding:10px 14px;border-radius:8px;border:0;cursor:pointer;background:transparent;color:var(--text);border:1px solid rgba(255,255,255,0.04);}
+.btn.primary{background:var(--accent);color:#fff;border:0;box-shadow:0 8px 24px rgba(124,92,255,0.12);}
+.quiz-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.quiz-controls{display:flex;gap:8px;justify-content:flex-end;margin-top:12px;}
+footer{margin-top:18px;text-align:center;color:var(--muted);font-size:0.85rem;}
+small{opacity:0.9;}

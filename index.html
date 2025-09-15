@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Profissões - Augusto</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="author" content="Augusto">
+</head>
+<body class="dark">
+  <div class="app">
+    <header>
+      <h1>Quiz de Profissões</h1>
+      <p class="subtitle">Escolha uma profissão e teste seus conhecimentos</p>
+    </header>
+
+    <main id="main">
+      <section id="screen-start" class="card center">
+        <img src="capa.jpg" alt="Capa" class="cover">
+        <h2>Bem-vindo</h2>
+        <p>Clique em <strong>Iniciar</strong> para preparar o jogo.</p>
+        <button id="btn-init" class="btn primary">Iniciar</button>
+      </section>
+
+      <section id="screen-setup" class="card hidden">
+        <h2>Configuração</h2>
+        <p>Escolha a profissão para o quiz. O botão <em>Jogar</em> aparecerá depois de iniciar.</p>
+        <div id="professions" class="grid"></div>
+        <div class="actions">
+          <button id="btn-play" class="btn primary hidden">Jogar</button>
+          <button id="btn-back" class="btn">Voltar</button>
+        </div>
+      </section>
+
+      <section id="screen-quiz" class="card hidden">
+        <div class="quiz-header">
+          <h2 id="quiz-title">Quiz</h2>
+          <div id="progress">Pergunta <span id="current">1</span>/<span id="total">15</span></div>
+        </div>
+        <div id="question-area" class="question-area"></div>
+        <div id="answers" class="answers"></div>
+        <div class="quiz-controls">
+          <button id="btn-next" class="btn primary" disabled>Próxima</button>
+          <button id="btn-end" class="btn" hidden>Encerrar</button>
+        </div>
+      </section>
+
+      <section id="screen-result" class="card hidden">
+        <h2>Resultado</h2>
+        <p>Você acertou <strong id="score"></strong> de <span id="score-total"></span>.</p>
+        <div class="result-actions">
+          <button id="btn-restart" class="btn">Reiniciar</button>
+          <button id="btn-setup" class="btn primary">Escolher outra profissão</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Arquivo: Augusto — Desenvolvido por Augusto</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
